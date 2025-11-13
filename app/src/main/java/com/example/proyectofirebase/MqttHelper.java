@@ -10,7 +10,7 @@ import java.nio.charset.StandardCharsets;
 public class MqttHelper {
 
     private final Mqtt3AsyncClient client;
-    private static final String TAG = "MQTT";
+    private static final String TAG = "";
 
     private String pendingTopic = null;
     private MqttCallback pendingCallback = null;
@@ -74,9 +74,9 @@ public class MqttHelper {
                 .send()
                 .whenComplete((ack, error) -> {
                     if (error != null) {
-                        Log.e("MQTT", "❌ Error al publicar", error);
+                        Log.e("", "❌ Error al publicar", error);
                     } else {
-                        Log.d("MQTT", "📤 Publicado en: " + topic);
+                        Log.d("", "📤 Publicado en: " + topic);
                     }
                 });
     }
