@@ -54,6 +54,9 @@ dependencies {
 
     // Firebase
     implementation(libs.firebase.database)
+    implementation("com.google.firebase:firebase-auth:22.3.1")
+
+
 
     // AndroidX
     implementation(libs.appcompat)
