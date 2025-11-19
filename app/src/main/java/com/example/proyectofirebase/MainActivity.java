@@ -71,7 +71,7 @@ public class MainActivity extends AppCompatActivity {
 
                 runOnUiThread(() -> {
                     // Guardar mensaje recibido en Room + Firebase
-                    viewModel.insertar(new Usuario("MQTT", msg));
+                    viewModel.insertar(new Usuario(topic, msg));
                 });
             });
 
